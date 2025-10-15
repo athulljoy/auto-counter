@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Button } from "react-bootstrap";
-rb
+
 
 function Counter() {
   const [counter, setCounter] = useState(0);
@@ -18,13 +18,13 @@ function Counter() {
   }
   return (
     <>
-      <div className="container border border-2 rounded p-5" style={{ marginTop: "200px" }}>
+      <div className="container border border-2 rounded-3 p-5 w-25 shadow" style={{ marginTop: "200px" }}>
         <div className="text-center">
-          <h1 className="text-danger">Counter Application</h1>
+          <h1 className="text-primary mb-5">Counter Application</h1>
           <h1 className="fw-bolder">{counter}</h1>
         </div>
         <div className="text-center p-4">
-          <Button variant="danger" className="m-2" onClick={reset}>
+          <Button variant="danger" className="btn btn-lg m-2" onClick={reset}>
             Reset
           </Button>
 
